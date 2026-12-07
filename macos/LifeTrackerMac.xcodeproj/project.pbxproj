@@ -1,0 +1,543 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0389020C5F6FF0B119F0E4A5 /* TrackerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B147DF19D982A9185B8CD797 /* TrackerViewModel.swift */; };
+		038D2532664743712D03706F /* TrackerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED69CDF1BF9D751DC79090A /* TrackerModels.swift */; };
+		03D3952D6F749CC84BADD0D0 /* GitHubClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B3DFA05BD315414912E8B7 /* GitHubClient.swift */; };
+		045F519E9D7D93289AB9DD6D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69A6E9F7C06096DA7E9B4110 /* WidgetKit.framework */; };
+		04C563C9A5ECD02AD845FD1F /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F5C86FEA29743D0EFA2784 /* KeychainHelper.swift */; };
+		0894F741CDC062FCA29A94C0 /* TrackerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED69CDF1BF9D751DC79090A /* TrackerModels.swift */; };
+		1236BDEE55AD5D2ECDACA4A9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CF0DBE4417E10B325B2ACC5 /* SwiftUI.framework */; };
+		2349D4E7449B133490287871 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 626D45F1AAA98971B86B2A79 /* SharedStore.swift */; };
+		286B085657A6DF0FC8549A74 /* GitHubClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B3DFA05BD315414912E8B7 /* GitHubClient.swift */; };
+		3AFCCE45FB055F6983CBE5C6 /* ResetRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC452C6E1B17E3C23F56030 /* ResetRules.swift */; };
+		4DCC3D38EDE6174F5811BC2A /* ToggleHabitIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E5A79027A2A04CF70D3673A /* ToggleHabitIntent.swift */; };
+		525E8F6FAF66CCFE5238E13C /* LifeTrackerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43C3641D3339B0AE4654E10 /* LifeTrackerWidget.swift */; };
+		7E7370D52C6AAB5BE992FD7B /* ResetRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC452C6E1B17E3C23F56030 /* ResetRules.swift */; };
+		91D4A9FEE709FEBAA7675870 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 626D45F1AAA98971B86B2A79 /* SharedStore.swift */; };
+		A5147950D5E6C90C0CBDC5BC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0B0B94865DC5E6F52CA2FA /* SettingsView.swift */; };
+		A5BC14E256112A71B58A028C /* LifeTrackerWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 08F72126C100F55D83574B75 /* LifeTrackerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B666D8337FC6523E3686FB4C /* LifeTrackerMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98FD2B0F2661458F8CF97CB8 /* LifeTrackerMacApp.swift */; };
+		C1B504D57A2F11705DE5EA6C /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EBD0A1997C29CEC0EB1533C /* MenuBarContentView.swift */; };
+		CC1D07D3E0F24B0DAB6BD0D3 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F5C86FEA29743D0EFA2784 /* KeychainHelper.swift */; };
+		FD59408E3F9AC645FD0C3FDE /* AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 02DB918D66A197A01D9277E0 /* AppIntents.framework */; };
+		FDD6D95913160F4DF731ED48 /* ToggleHabitIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E5A79027A2A04CF70D3673A /* ToggleHabitIntent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BB34D7035775B70171976316 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 699C2C7A794C3C5B98D4A4D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18744BFBCE6F4811F759C549;
+			remoteInfo = LifeTrackerWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2F471F0494292A8022678634 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A5BC14E256112A71B58A028C /* LifeTrackerWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02DB918D66A197A01D9277E0 /* AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppIntents.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
+		08F72126C100F55D83574B75 /* LifeTrackerWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LifeTrackerWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		241B29553F737C5BE7702275 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2E5A79027A2A04CF70D3673A /* ToggleHabitIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleHabitIntent.swift; sourceTree = "<group>"; };
+		340CCFF2792732DA6349DABE /* LifeTrackerWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeTrackerWidget.entitlements; sourceTree = "<group>"; };
+		540C37B4ABAA771883E3716E /* LifeTrackerMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeTrackerMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		59356A1E5C70A6F4CCAA4E11 /* LifeTrackerMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeTrackerMac.entitlements; sourceTree = "<group>"; };
+		626D45F1AAA98971B86B2A79 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		69A6E9F7C06096DA7E9B4110 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		6ED69CDF1BF9D751DC79090A /* TrackerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerModels.swift; sourceTree = "<group>"; };
+		7CF0DBE4417E10B325B2ACC5 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		8EBD0A1997C29CEC0EB1533C /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContentView.swift; sourceTree = "<group>"; };
+		98FD2B0F2661458F8CF97CB8 /* LifeTrackerMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTrackerMacApp.swift; sourceTree = "<group>"; };
+		B147DF19D982A9185B8CD797 /* TrackerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerViewModel.swift; sourceTree = "<group>"; };
+		B1F5C86FEA29743D0EFA2784 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		C158AE8428C33F795EDEDC4B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D43C3641D3339B0AE4654E10 /* LifeTrackerWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTrackerWidget.swift; sourceTree = "<group>"; };
+		E4B3DFA05BD315414912E8B7 /* GitHubClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubClient.swift; sourceTree = "<group>"; };
+		ED0B0B94865DC5E6F52CA2FA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		EDC452C6E1B17E3C23F56030 /* ResetRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetRules.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3E5B3BA1F9F02D84E66E8581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				045F519E9D7D93289AB9DD6D /* WidgetKit.framework in Frameworks */,
+				1236BDEE55AD5D2ECDACA4A9 /* SwiftUI.framework in Frameworks */,
+				FD59408E3F9AC645FD0C3FDE /* AppIntents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03F371316BE3F8EB4A0F8FC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				540C37B4ABAA771883E3716E /* LifeTrackerMac.app */,
+				08F72126C100F55D83574B75 /* LifeTrackerWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		24842C756933FD7734E7D356 /* LifeTrackerMac */ = {
+			isa = PBXGroup;
+			children = (
+				C158AE8428C33F795EDEDC4B /* Info.plist */,
+				59356A1E5C70A6F4CCAA4E11 /* LifeTrackerMac.entitlements */,
+				98FD2B0F2661458F8CF97CB8 /* LifeTrackerMacApp.swift */,
+				8EBD0A1997C29CEC0EB1533C /* MenuBarContentView.swift */,
+				ED0B0B94865DC5E6F52CA2FA /* SettingsView.swift */,
+				B147DF19D982A9185B8CD797 /* TrackerViewModel.swift */,
+			);
+			path = LifeTrackerMac;
+			sourceTree = "<group>";
+		};
+		33E8AC08413DE54F6CF6500D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				02DB918D66A197A01D9277E0 /* AppIntents.framework */,
+				7CF0DBE4417E10B325B2ACC5 /* SwiftUI.framework */,
+				69A6E9F7C06096DA7E9B4110 /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6192643A02B3D9328A216234 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E4B3DFA05BD315414912E8B7 /* GitHubClient.swift */,
+				B1F5C86FEA29743D0EFA2784 /* KeychainHelper.swift */,
+				EDC452C6E1B17E3C23F56030 /* ResetRules.swift */,
+				626D45F1AAA98971B86B2A79 /* SharedStore.swift */,
+				2E5A79027A2A04CF70D3673A /* ToggleHabitIntent.swift */,
+				6ED69CDF1BF9D751DC79090A /* TrackerModels.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E24CBD1EE8D9669C39B37584 /* LifeTrackerWidget */ = {
+			isa = PBXGroup;
+			children = (
+				241B29553F737C5BE7702275 /* Info.plist */,
+				340CCFF2792732DA6349DABE /* LifeTrackerWidget.entitlements */,
+				D43C3641D3339B0AE4654E10 /* LifeTrackerWidget.swift */,
+			);
+			path = LifeTrackerWidget;
+			sourceTree = "<group>";
+		};
+		E54FEC1DCA52D843E6EE81ED = {
+			isa = PBXGroup;
+			children = (
+				24842C756933FD7734E7D356 /* LifeTrackerMac */,
+				E24CBD1EE8D9669C39B37584 /* LifeTrackerWidget */,
+				6192643A02B3D9328A216234 /* Shared */,
+				33E8AC08413DE54F6CF6500D /* Frameworks */,
+				03F371316BE3F8EB4A0F8FC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		18744BFBCE6F4811F759C549 /* LifeTrackerWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BFA194520DAC876C3CE22556 /* Build configuration list for PBXNativeTarget "LifeTrackerWidget" */;
+			buildPhases = (
+				319C83D1288FE0C4275F1BE4 /* Sources */,
+				3E5B3BA1F9F02D84E66E8581 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeTrackerWidget;
+			packageProductDependencies = (
+			);
+			productName = LifeTrackerWidget;
+			productReference = 08F72126C100F55D83574B75 /* LifeTrackerWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EC41F13F11DA1A2545D4C6F0 /* LifeTrackerMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B99873554C16C922EA5829CA /* Build configuration list for PBXNativeTarget "LifeTrackerMac" */;
+			buildPhases = (
+				737B82D35613E06E6ED3D09F /* Sources */,
+				2F471F0494292A8022678634 /* Embed Foundation Extensions */,
+				901F759E5062D6B1C6C092FF /* Ad-Hoc Sign App and Widget with Entitlements */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3418C6EDDCE4109E24E2066E /* PBXTargetDependency */,
+			);
+			name = LifeTrackerMac;
+			packageProductDependencies = (
+			);
+			productName = LifeTrackerMac;
+			productReference = 540C37B4ABAA771883E3716E /* LifeTrackerMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		699C2C7A794C3C5B98D4A4D4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					18744BFBCE6F4811F759C549 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					EC41F13F11DA1A2545D4C6F0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 1A586EEA77D445E1A42ADE2F /* Build configuration list for PBXProject "LifeTrackerMac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E54FEC1DCA52D843E6EE81ED;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 03F371316BE3F8EB4A0F8FC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EC41F13F11DA1A2545D4C6F0 /* LifeTrackerMac */,
+				18744BFBCE6F4811F759C549 /* LifeTrackerWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		901F759E5062D6B1C6C092FF /* Ad-Hoc Sign App and Widget with Entitlements */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Ad-Hoc Sign App and Widget with Entitlements";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "codesign --force --sign - --entitlements \"${SRCROOT}/LifeTrackerWidget/LifeTrackerWidget.entitlements\" \"${TARGET_BUILD_DIR}/${WRAPPER_NAME}/Contents/PlugIns/LifeTrackerWidget.appex\"\ncodesign --force --sign - --entitlements \"${SRCROOT}/LifeTrackerMac/LifeTrackerMac.entitlements\" \"${TARGET_BUILD_DIR}/${WRAPPER_NAME}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		319C83D1288FE0C4275F1BE4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				286B085657A6DF0FC8549A74 /* GitHubClient.swift in Sources */,
+				CC1D07D3E0F24B0DAB6BD0D3 /* KeychainHelper.swift in Sources */,
+				525E8F6FAF66CCFE5238E13C /* LifeTrackerWidget.swift in Sources */,
+				7E7370D52C6AAB5BE992FD7B /* ResetRules.swift in Sources */,
+				2349D4E7449B133490287871 /* SharedStore.swift in Sources */,
+				4DCC3D38EDE6174F5811BC2A /* ToggleHabitIntent.swift in Sources */,
+				038D2532664743712D03706F /* TrackerModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		737B82D35613E06E6ED3D09F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03D3952D6F749CC84BADD0D0 /* GitHubClient.swift in Sources */,
+				04C563C9A5ECD02AD845FD1F /* KeychainHelper.swift in Sources */,
+				B666D8337FC6523E3686FB4C /* LifeTrackerMacApp.swift in Sources */,
+				C1B504D57A2F11705DE5EA6C /* MenuBarContentView.swift in Sources */,
+				3AFCCE45FB055F6983CBE5C6 /* ResetRules.swift in Sources */,
+				A5147950D5E6C90C0CBDC5BC /* SettingsView.swift in Sources */,
+				91D4A9FEE709FEBAA7675870 /* SharedStore.swift in Sources */,
+				FDD6D95913160F4DF731ED48 /* ToggleHabitIntent.swift in Sources */,
+				0894F741CDC062FCA29A94C0 /* TrackerModels.swift in Sources */,
+				0389020C5F6FF0B119F0E4A5 /* TrackerViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3418C6EDDCE4109E24E2066E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18744BFBCE6F4811F759C549 /* LifeTrackerWidget */;
+			targetProxy = BB34D7035775B70171976316 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1B13618CBEEE76D3552BC675 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LifeTrackerMac/LifeTrackerMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = LifeTrackerMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.varun.lifetracker;
+				PRODUCT_NAME = LifeTrackerMac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		421BA4147AF2FB155314AF6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LifeTrackerMac/LifeTrackerMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = LifeTrackerMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.varun.lifetracker;
+				PRODUCT_NAME = LifeTrackerMac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9272A34B030107C7D6AA0FA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		93D17FAE8E108AE312B13DFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LifeTrackerWidget/LifeTrackerWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = LifeTrackerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.varun.lifetracker.widget;
+				PRODUCT_NAME = LifeTrackerWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		99A189350091411C237A1AC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LifeTrackerWidget/LifeTrackerWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = LifeTrackerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.varun.lifetracker.widget;
+				PRODUCT_NAME = LifeTrackerWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		C2B607BB808343C035D40757 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A586EEA77D445E1A42ADE2F /* Build configuration list for PBXProject "LifeTrackerMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2B607BB808343C035D40757 /* Debug */,
+				9272A34B030107C7D6AA0FA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B99873554C16C922EA5829CA /* Build configuration list for PBXNativeTarget "LifeTrackerMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B13618CBEEE76D3552BC675 /* Debug */,
+				421BA4147AF2FB155314AF6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BFA194520DAC876C3CE22556 /* Build configuration list for PBXNativeTarget "LifeTrackerWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				93D17FAE8E108AE312B13DFD /* Debug */,
+				99A189350091411C237A1AC8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 699C2C7A794C3C5B98D4A4D4 /* Project object */;
+}

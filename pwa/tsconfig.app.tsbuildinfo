@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/habitlist.tsx","./src/components/progressheader.tsx","./src/components/settingsmodal.tsx","./src/components/syncpill.tsx","./src/lib/defaults.ts","./src/lib/github.ts","./src/lib/resetrules.ts","./src/lib/storage.ts","./src/types/tracker.ts"],"version":"5.9.3"}

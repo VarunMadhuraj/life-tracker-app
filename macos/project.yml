@@ -1,0 +1,67 @@
+name: LifeTrackerMac
+options:
+  bundleIdPrefix: com.varun.lifetracker
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: ""
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+
+targets:
+  LifeTrackerMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: LifeTrackerMac
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.varun.lifetracker
+        PRODUCT_NAME: LifeTrackerMac
+        INFOPLIST_FILE: LifeTrackerMac/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LifeTrackerMac/LifeTrackerMac.entitlements
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+    dependencies:
+      - target: LifeTrackerWidget
+        embed: true
+    postBuildScripts:
+      - name: Ad-Hoc Sign App and Widget with Entitlements
+        basedOnDependencyAnalysis: false
+        script: |
+          codesign --force --sign - --entitlements "${SRCROOT}/LifeTrackerWidget/LifeTrackerWidget.entitlements" "${TARGET_BUILD_DIR}/${WRAPPER_NAME}/Contents/PlugIns/LifeTrackerWidget.appex"
+          codesign --force --sign - --entitlements "${SRCROOT}/LifeTrackerMac/LifeTrackerMac.entitlements" "${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
+
+  LifeTrackerWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: LifeTrackerWidget
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.varun.lifetracker.widget
+        PRODUCT_NAME: LifeTrackerWidget
+        INFOPLIST_FILE: LifeTrackerWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LifeTrackerWidget/LifeTrackerWidget.entitlements
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+          - "@executable_path/../../../../Frameworks"
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+      - sdk: AppIntents.framework
